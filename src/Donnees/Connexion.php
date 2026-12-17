@@ -20,12 +20,12 @@ final class Connexion
             'pgsql:host=%s;port=%s;dbname=%s',
             self::variable('DB_HOST', 'postgresql-opotable.alwaysdata.net'),
             self::variable('DB_PORT', '5432'),
-            self::variable('DB_NAME', 'opotable_bd'),
+            self::variable('DB_NAME', 'eau'),
         );
 
         return new PDO(
             $dsn,
-            self::variable('DB_USER', 'opotable'),
+            self::variable('DB_USER', 'eau'),
             self::variable('DB_PASSWORD', 'OpotableKYS67!'),
             [
                 // Une erreur SQL lève une exception au lieu de passer inaperçue.
