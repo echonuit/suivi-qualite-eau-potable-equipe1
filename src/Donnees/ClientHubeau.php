@@ -39,4 +39,24 @@ final class ClientHubeau
             }
         }
     }
+
+    /**
+     * @return list<array<string, mixed>>
+     */
+    public function parcourir(string $adresse) : array{
+        $tab = [];
+        $currentPage = $adresse;
+        while($currentPage !== null) {
+            $response = $this -> apiRequest($currentPage);
+            $tab = array_merge($tab,$response['data']);
+            if (is_string($response['next'])){
+                $currentPage = $response['next'];
+                $fix = str_replace('http://', 'https://', $currentPage);
+                $currentPage = $fix;
+            } else {
+                $currentPage = null;
+            }
+        }
+        return array_values($tab);
+    }
 }
