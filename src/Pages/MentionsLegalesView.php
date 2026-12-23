@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-class MentionsLegalesView extends AbstactView
+class MentionsLegalesView extends AbstractView
 {
     public function __construct() {}
 
