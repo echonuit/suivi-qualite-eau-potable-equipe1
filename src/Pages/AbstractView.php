@@ -71,6 +71,6 @@ abstract class AbstractView
 
     public function __construct(string $titre)
     {
-       $this->titre = $titre;
+        $this->titre = $titre;
     }
 }
