@@ -18,4 +18,29 @@ final class TriResultat
             'code_parametre_cas' => $res['code_parametre_cas'],
         ];
     }
+
+    /**
+         * @param array<string, mixed> $res
+         * @return array<string, mixed>
+         */
+    public function extraireUnite(array $res): array
+    {
+        return [
+            'id_unite' => $res['code_unite'],
+            'libelle_unite' => $res['libelle_unite']
+        ];
+    }
+
+    /**
+         * @param array<string, mixed> $res
+         * @return array<string, mixed>
+         */
+    public function extrairePrelevement(array $res): array
+    {
+        return [
+            'id_prelevement' => $res['code_prelevement'],
+            'date_prelevement' => $res['date_prelevement'],
+            'conclusion_conformite' => $res['conclusion_conformite_prelevement']
+        ];
+    }
 }
