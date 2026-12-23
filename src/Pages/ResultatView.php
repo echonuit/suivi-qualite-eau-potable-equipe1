@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-class ResultatView extends AbstactView
+class ResultatView extends AbstractView
 {
     private array $resultat;
 

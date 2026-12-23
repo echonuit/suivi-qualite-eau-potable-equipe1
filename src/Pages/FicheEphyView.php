@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-class FicheEphyView extends AbstactView
+class FicheEphyView extends AbstractView
 {
     private array $informationsEphy;
 

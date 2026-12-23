@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-class ReseauxView extends AbstactView
+class ReseauxView extends AbstractView
 {
     private array $reseaux;
 

@@ -10,9 +10,7 @@ class ficheEphyModel
 
     private boolean $estAutorise;
 
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function getFicheCas(string $codeCas): array
     {

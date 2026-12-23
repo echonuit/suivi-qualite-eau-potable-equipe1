@@ -1,7 +1,9 @@
 <?php
 
 declare(strict_types=1);
+
 namespace EauPotable\Donnees;
+
 class resultatModel
 {
     private int $codeParametre;
@@ -26,9 +28,7 @@ class resultatModel
 
     private reseauxModel $reseaux;
 
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function getCodeParam(): int
     {

@@ -2,11 +2,9 @@
 
 declare(strict_types=1);
 
-class RechercheView extends AbstactView
+class RechercheView extends AbstractView
 {
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function afficher(): string
     {

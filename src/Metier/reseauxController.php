@@ -8,9 +8,7 @@ use EauPotable\Donnees\reseauxModel;
 
 class reseauxController
 {
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function reseauxModel(): ReseauxModel
     {

@@ -1,7 +1,9 @@
 <?php
 
 declare(strict_types=1);
+
 namespace EauPotable\Donnees;
+
 class reseauxModel
 {
     private string $idReseaux;
@@ -10,9 +12,7 @@ class reseauxModel
 
     private string $codeInsee;
 
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function getInfosReseaux(string $idReseau): array
     {

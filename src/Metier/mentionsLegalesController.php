@@ -4,9 +4,7 @@ declare(strict_types=1);
 
 class mentionsLegalesController
 {
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function index(): void
     {
