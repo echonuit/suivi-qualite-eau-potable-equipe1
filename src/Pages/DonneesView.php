@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-class DonneesView extends AbstactView
+class DonneesView extends AbstractView
 {
     public function __construct() {}
 
