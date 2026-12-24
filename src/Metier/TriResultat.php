@@ -43,4 +43,37 @@ final class TriResultat
             'conclusion_conformite' => $res['conclusion_conformite_prelevement']
         ];
     }
+
+    /**
+         * @param array<string, mixed> $donnee
+         * @return list<array<string, mixed>>
+         */
+    public function extraireReseaux(array $donnee): array
+    {
+        $resultat = [];
+        foreach($donnee['reseaux'] as $don) {
+            $resultat[] = [
+                'code_reseau' => $don['code'],
+                'nom_reseau' => $don['nom']
+            ];
+        }
+        return $resultat;
+    }
+
+    /**
+         * @param array<string, mixed> $donnee
+         * @return array<string, mixed>
+         */
+    public function extraireResultat(array $donnee): array
+    {
+        return [
+            'resultat_numerique' => $donnee['resultat_numerique'],
+            'resultat_alphanumerique' => $donnee['resultat_alphanumerique'],
+            'limite_qualite' => $donnee['limite_qualite_parametre'],
+            'reference_qualite' => $donnee['reference_qualite_parametre'],
+            'id_prelevement' => $donnee['code_prelevement'],
+            'code_parametre' => $donnee['code_parametre'],
+            'id_unite' => $donnee['code_unite']
+        ];
+    }
 }
