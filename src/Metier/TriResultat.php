@@ -27,7 +27,7 @@ final class TriResultat
     {
         return [
             'id_unite' => $res['code_unite'],
-            'libelle_unite' => $res['libelle_unite']
+            'libelle_unite' => $res['libelle_unite'],
         ];
     }
 
@@ -40,7 +40,7 @@ final class TriResultat
         return [
             'id_prelevement' => $res['code_prelevement'],
             'date_prelevement' => $res['date_prelevement'],
-            'conclusion_conformite' => $res['conclusion_conformite_prelevement']
+            'conclusion_conformite' => $res['conclusion_conformite_prelevement'],
         ];
     }
 
@@ -51,10 +51,10 @@ final class TriResultat
     public function extraireReseaux(array $donnee): array
     {
         $resultat = [];
-        foreach($donnee['reseaux'] as $don) {
+        foreach ($donnee['reseaux'] as $don) {
             $resultat[] = [
                 'code_reseau' => $don['code'],
-                'nom_reseau' => $don['nom']
+                'nom_reseau' => $don['nom'],
             ];
         }
         return $resultat;
@@ -73,7 +73,8 @@ final class TriResultat
             'reference_qualite' => $donnee['reference_qualite_parametre'],
             'id_prelevement' => $donnee['code_prelevement'],
             'code_parametre' => $donnee['code_parametre'],
-            'id_unite' => $donnee['code_unite']
+            'id_unite' => $donnee['code_unite'],
+            'code_lieu_analyse' => $donnee['code_lieu_analyse'],
         ];
     }
 }

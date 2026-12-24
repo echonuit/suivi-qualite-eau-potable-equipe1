@@ -38,22 +38,22 @@ final class TriResultatTest extends TestCase
         $reseau = [
             'code_commune' => '13001',
             'reseaux' => [
-            ['code' => '013000618', 'nom' => 'AIX-COUTERON'],
-            ['code' => '013000999', 'nom' => 'TEST'],
-        ],
-    ];
+                ['code' => '013000618', 'nom' => 'AIX-COUTERON'],
+                ['code' => '013000999', 'nom' => 'TEST'],
+            ],
+        ];
         $attendu = [
-        ['code_reseau' => '013000618', 'nom_reseau' => 'AIX-COUTERON'],
-        ['code_reseau' => '013000999', 'nom_reseau' => 'TEST'],
-    ];
+            ['code_reseau' => '013000618', 'nom_reseau' => 'AIX-COUTERON'],
+            ['code_reseau' => '013000999', 'nom_reseau' => 'TEST'],
+        ];
         $reel = (new TriResultat())->extraireReseaux($reseau);
         self::assertSame($attendu, $reel);
     }
 
     public function testExtraireResultat(): void
     {
-        $data = ['resultat_numerique' => 8.0, 'resultat_alphanumerique' => '8,0', 'limite_qualite_parametre' => null, 'reference_qualite_parametre' => '>=6,5 et <=9 unité pH', 'code_prelevement' => '01300294607', 'code_parametre' => '1302', 'code_unite' => '264', 'code_commune' => '13001'];
-        $attendu = ['resultat_numerique' => 8.0, 'resultat_alphanumerique' => '8,0', 'limite_qualite' => null, 'reference_qualite' => '>=6,5 et <=9 unité pH', 'id_prelevement' => '01300294607', 'code_parametre' => '1302', 'id_unite' => '264'];
+        $data = ['resultat_numerique' => 8.0, 'resultat_alphanumerique' => '8,0', 'limite_qualite_parametre' => null, 'reference_qualite_parametre' => '>=6,5 et <=9 unité pH', 'code_prelevement' => '01300294607', 'code_parametre' => '1302', 'code_unite' => '264','code_lieu_analyse' => 'T', 'code_commune' => '13001'];
+        $attendu = ['resultat_numerique' => 8.0, 'resultat_alphanumerique' => '8,0', 'limite_qualite' => null, 'reference_qualite' => '>=6,5 et <=9 unité pH', 'id_prelevement' => '01300294607', 'code_parametre' => '1302', 'id_unite' => '264', 'code_lieu_analyse' => 'T'];
         $reel = (new TriResultat())->extraireResultat($data);
         self::assertSame($attendu, $reel);
     }
