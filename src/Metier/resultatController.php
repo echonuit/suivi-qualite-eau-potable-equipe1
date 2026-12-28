@@ -9,10 +9,7 @@ use EauPotable\Donnees\resultatModel;
 
 class resultatController
 {
-
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     private function resultatModel(): resultatModel
     {

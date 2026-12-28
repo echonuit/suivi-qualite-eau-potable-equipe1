@@ -6,9 +6,7 @@ use Donnees\rechercheModel;
 
 class rechercheController
 {
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function rechercheModel(): rechercheModel
     {
