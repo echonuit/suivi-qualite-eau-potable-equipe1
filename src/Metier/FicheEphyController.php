@@ -6,9 +6,7 @@ use Donnees\ficheEphyModel;
 
 class FicheEphyController
 {
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function ephyModel(): ficheEphyModel
     {

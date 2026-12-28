@@ -8,9 +8,7 @@ class rechercheModel
 
     private string $codeInsee;
 
-    public function __construct()
-    {
-    }
+    public function __construct() {}
 
     public function getCommune(string $nomCommune): array
     {
