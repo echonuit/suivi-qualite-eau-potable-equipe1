@@ -2,7 +2,10 @@
 
 declare(strict_types=1);
 
-use Donnees\rechercheModel;
+namespace EauPotable\Metier;
+
+use EauPotable\Donnees\rechercheModel;
+use EauPotable\Pages\RechercheView;
 
 class rechercheController
 {
@@ -10,17 +13,17 @@ class rechercheController
 
     public function rechercheModel(): rechercheModel
     {
-        // TODO implement here
-        throw new \LogicException('Not implemented');
+        return new rechercheModel();
     }
 
-    public function index(): void
+    public function index(): string
     {
-        // TODO implement here
+        return (new RechercheView())->genererPage();
     }
 
-    public function chercherCommune(string $nom): void
+    public function chercherCommune(string $nom): string
     {
-        // TODO implement here
+        $recheche = $this->rechercheModel()->getCommune($nom);
+        return (new RechercheView($recheche))->genererPage();
     }
 }
